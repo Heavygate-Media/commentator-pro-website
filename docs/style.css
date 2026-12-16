@@ -1,0 +1,40 @@
+:root{--bg:#fbfcfa;--ink:#17231b;--soft:#46554b;--rule:#dbe3dc;--green:#1f6b3a;--deep:#123f24;--tint:#edf4ee;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1511;--ink:#e9efea;--soft:#b3c0b7;--rule:#29352d;--green:#7fd09a;--tint:#18221b}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:var(--green);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.narrow{max-width:720px}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:20px}
+nav a{color:var(--soft);text-decoration:none;padding:6px 0}
+nav a:hover,nav a[aria-current]{color:var(--ink);text-decoration:underline}
+.doc{padding:52px 0 72px}
+.doc h1{font-size:40px;line-height:1.1;letter-spacing:-.02em;margin:0 0 6px}
+.doc h2{font-size:22px;margin:40px 0 10px}
+.doc h3{font-size:17px;margin:22px 0 6px}
+.doc p,.doc li,.doc td{color:var(--soft)}
+.doc strong{color:var(--ink)}
+.doc .dates{font-size:15px;margin:0 0 28px}
+.summary{background:var(--tint);border-radius:12px;padding:20px 24px;margin:0 0 12px}
+.summary h2{font-size:17px;margin:0 0 8px}
+.summary ul{margin:0}
+ul{padding-left:22px}li{margin-bottom:7px}
+.table{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--rule)}
+footer{border-top:1px solid var(--rule);color:var(--soft);font-size:15px;padding:28px 0 44px}
+footer p{margin:0 0 6px}
+@media (max-width:700px){.doc h1{font-size:33px}}
+.home{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;color:#fff;background:repeating-linear-gradient(90deg,#1b5c33 0 90px,#1f663a 90px 180px)}
+.home main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px 24px}
+.home .name{font-size:20px;font-weight:600;margin:10px 0 30px}
+.home h1{font-size:clamp(34px,5.6vw,60px);line-height:1.1;letter-spacing:-.02em;max-width:15em;margin:0 0 22px;text-wrap:balance}
+.home .soon{font-size:22px;margin:0}
+.home footer{border:0;color:#fff;background:#123f24;font-size:14px;text-align:center;padding:20px 0 24px}
+.home a{color:#fff}
+.home a:focus-visible{outline-color:#fff}
+.links{display:flex;justify-content:center;gap:24px;font-size:16px}
