@@ -2,6 +2,6 @@
 
 Four plain HTML pages in `docs/`, served by GitHub Pages. There is no build step: edit the HTML directly. All pages share `docs/style.css`, and each carries its own copy of the header and footer.
 
-It will live at https://commentator.pro. The domain isn't attached yet: that needs its DNS at Cloudflare changed first, then `docs/CNAME` added with `commentator.pro` in it.
+It lives at https://commentator.pro (the domain is set in `docs/CNAME`, and its DNS is at Cloudflare). Leave the MX, TXT and `sig1._domainkey` records there alone: they run the support email.
 
 The app's paywall will link to `/terms/` and `/privacy/`, so don't move them.
